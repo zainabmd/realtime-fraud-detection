@@ -47,9 +47,7 @@ flowchart LR
     LK & G & M & CP --> UI[FastAPI + Streamlit]
 ```
 The default broker is a built-in SQLite commit log (partitions, key ordering, consumer groups, offsets). Set
-`BROKER_BACKEND=kafka` to use Apache Kafka; the pipeline code stays the same. Details:
-[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
-
+`BROKER_BACKEND=kafka` to use Apache Kafka; the pipeline code stays the same. 
 ## Quick start
 ```bash
 pip install -r requirements.txt
@@ -129,12 +127,11 @@ realtime-fraud-detection/
 ├── tests/           # test_pipeline.py (15), test_2026.py (12)
 ├── models/          # champion, challenger, model card, drift reference profile
 ├── data/            # sample broker, lake, reference data, feature state, monitoring report
-├── docs/            # ARCHITECTURE, OPERATIONS, DATA_DICTIONARY, screenshots/
+├── docs/            # screenshots
 ├── run_local.py     # starts all services with one command
 └── Dockerfile, docker-compose.yml, requirements.txt, pyproject.toml, .env.example
 ```
-Run the tests with `python -m pytest -q`. More docs: [Operations](docs/OPERATIONS.md) ·
-[Data dictionary](docs/DATA_DICTIONARY.md).
+Run the tests with `python -m pytest -q`. 
 
 ## Limitations
 - All data is simulated. Real traffic is noisier, so expect lower absolute scores. The gap between per-payment
