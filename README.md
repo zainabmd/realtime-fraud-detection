@@ -58,8 +58,7 @@ python run_local.py --fresh --hours 6 --tps 25
 This trains both models if missing (about 3 min), backfills 6 hours of history, then streams live at 25 events
 per second with every service running. Add `--drift-after-hours 4` to inject a spend shift.
 
-Set `ANTHROPIC_API_KEY` in your environment to use Claude; without it the copilot runs as a labelled offline
-analyst. Dashboard: http://localhost:8501 · API docs: http://localhost:8000/docs. To run on Kafka:
+Dashboard: http://localhost:8501 · API docs: http://localhost:8000/docs. To run on Kafka:
 `python -m src.train_model`, then `docker compose up -d --build`.
 
 ## How detection works
