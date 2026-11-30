@@ -119,15 +119,6 @@ Model Intelligence, Model Health, Rules & Patterns, Analyst Copilot and Pipeline
 | ![Model health: drift](docs/screenshots/model_health_drift.jpg) | ![Champion vs challenger](docs/screenshots/model_health_challenger.jpg) |
 | ![Copilot brief](docs/screenshots/copilot_brief.jpg) | ![Fraud rings](docs/screenshots/fraud_rings.jpg) |
 
-## API
-| Endpoint | Purpose |
-|---|---|
-| `GET /health`, `GET /metrics` | liveness, lake freshness, Prometheus metrics |
-| `POST /score` | score one transaction |
-| `GET /transactions/recent`, `/alerts`, `/stats` | recent activity and KPIs |
-| `GET /rings`, `GET /rings/{ring_id}` | rings from the latest graph snapshot |
-| `GET /model-health` | drift and champion-vs-challenger verdict |
-| `POST /copilot` | case brief; body `{"kind": "txn" \| "ring" \| "ask", "value": "..."}` |
 
 ## Project structure
 ```
